@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salidas de JavaScript - Ingeniería en Software</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 30px; background-color: #f4f7f6; }
+        .card { background: white; border-left: 5px solid #2ecc71; padding: 20px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); max-width: 600px; margin-bottom: 20px; }
+        h1 { color: #34495e; }
+        code { background: #eee; padding: 2px 5px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <h1>Práctica de Salidas en JS</h1>
+    
+    <div class="card">
+        <h3>Salida mediante <code>innerHTML</code>:</h3>
+        <p id="identificacion"></p>
+    </div>
+
+    <script>
+        // Variables con tus datos de carrera
+        const nombre = "Raúl";
+        const carrera = "Ingeniería en Software";
+        const practica = "Uso de Salidas en JS";
+
+        // 1. innerHTML: Modifica el contenido de un elemento HTML existente
+        document.getElementById("identificacion").innerHTML = 
+            "Estudiante: <b>" + nombre + "</b><br>Carrera: <b>" + carrera + "</b>";
+
+        // 2. document.write(): Escribe directamente en el flujo del documento
+        document.write("<p><i>Generado mediante <b>document.write()</b> para la materia de Programación Web.</i></p>");
+
+        // 3. window.alert(): Muestra un cuadro de diálogo emergente
+        window.alert("Bienvenido a la práctica de " + carrera);
+
+        // 4. console.log(): Envía datos a la consola del desarrollador (F12)
+        console.log("--- Registro de Actividad ---");
+        console.log("Nombre: " + nombre);
+        console.log("Carrera: " + carrera);
+        console.log("Estado: Script ejecutado correctamente.");
+    </script>
+</body>
+</html>
